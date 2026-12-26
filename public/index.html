@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TV programa</title>
+  <meta name="description" content="Lietuvos TV programa: savaitė į priekį ir dvi savaitės istorijos.">
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12151b" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>TV programa</h1>
+    <input type="search" id="search" placeholder="Ieškoti visose dienose" aria-label="Ieškoti laidos" autocomplete="off">
+  </div>
+  <nav id="days" aria-label="Dienos"></nav>
+  <div class="filters" id="filters">
+    <div id="modes" role="group" aria-label="Filtras"></div>
+    <div id="groups" role="group" aria-label="Kanalai"></div>
+  </div>
+</header>
+<main>
+  <p id="notice" role="status" hidden></p>
+  <h2 id="heading"></h2>
+  <div id="content"></div>
+</main>
+<footer id="footer"></footer>
+<dialog id="details" aria-labelledby="d-title">
+  <img id="d-image" alt="" hidden>
+  <div class="d-body">
+    <p id="d-when"></p>
+    <h2 id="d-title"></h2>
+    <p id="d-info"></p>
+    <p id="d-genres"></p>
+    <p id="d-desc"></p>
+    <div class="d-actions">
+      <button type="button" id="d-more">Kiti rodymai</button>
+      <button type="button" id="d-close">Uždaryti</button>
+    </div>
+  </div>
+</dialog>
+<script src="app.js" type="module"></script>
+</body>
+</html>
